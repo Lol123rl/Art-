@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bsft1y46yvibb"]
+
+[ext_resource type="Script" uid="uid://di7oimsdc2dvc" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="Script" uid="uid://dqkfmonukjny5" path="res://art.gd" id="2_lquwl"]
+[ext_resource type="Script" uid="uid://cv0kgk4l7mgjt" path="res://ai.gd" id="3_7mycd"]
+[ext_resource type="Script" uid="uid://djlax1ot1m5c1" path="res://game.gd" id="4_272bh"]
+[ext_resource type="AudioStream" uid="uid://ctiwrqfgcpdoi" path="res://ikoliks_aj-background-music-320427.mp3" id="5_lquwl"]
+[ext_resource type="AudioStream" uid="uid://c2xq5fh4pdkkf" path="res://hitslab-classical-classical-piano-430818.mp3" id="6_7mycd"]
+[ext_resource type="AudioStream" uid="uid://bidt5bpthwnne" path="res://krasnoshchok-background-music-soft-calm-404429.mp3" id="7_272bh"]
+
+[node name="Main" type="Node2D" unique_id=176998527]
+script = ExtResource("1_1bvp3")
+
+[node name="Art" type="Node2D" parent="." unique_id=1238635809]
+script = ExtResource("2_lquwl")
+
+[node name="AI" type="Node2D" parent="." unique_id=310882987]
+script = ExtResource("3_7mycd")
+
+[node name="Game" type="Node2D" parent="." unique_id=2061893221]
+script = ExtResource("4_272bh")
+
+[node name="ArtSound" type="AudioStreamPlayer2D" parent="." unique_id=1911038677]
+stream = ExtResource("5_lquwl")
+
+[node name="MainMenu" type="AudioStreamPlayer2D" parent="." unique_id=550875865]
+stream = ExtResource("6_7mycd")
+
+[node name="Loading" type="AudioStreamPlayer2D" parent="." unique_id=457079579]
+stream = ExtResource("7_272bh")
